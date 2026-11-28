@@ -159,7 +159,11 @@
       font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
       color: var(--ink-soft); font-weight: 700; margin-bottom: 6px;
     }
-    .writing-item { padding: 18px 0; border-top: 1px solid var(--rule); }
+    .feature-card { padding: 0 0 22px; overflow: hidden; }
+    .feature-card .thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; margin-bottom: 16px; }
+    .feature-card .tag, .feature-card h3, .feature-card p, .feature-card .when { margin-left: 20px; margin-right: 20px; }
+    .writing-item { padding: 18px 0; border-top: 1px solid var(--rule); display: flex; gap: 16px; align-items: center; }
+    .writing-item .thumb { width: 112px; height: 72px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
     .writing-item:first-of-type { border-top: none; padding-top: 0; }
     .writing-item a { color: var(--ink); text-decoration: none; font-weight: 650; font-size: 17px; }
     .writing-item a:hover { color: var(--accent); }
@@ -194,6 +198,7 @@
       .headshot { width: 128px; height: 128px; }
       .venture-flex { flex-direction: column; align-items: flex-start; }
       .feature-grid { grid-template-columns: 1fr; }
+      .writing-item .thumb { width: 84px; height: 56px; }
     }
   </style>
 </head>
@@ -316,134 +321,216 @@
       <h2>Writing</h2>
 
       <div class="feature-grid">
-        <a class="feature-card" href="articles/twenty-five-years-in-capital.html">
-          <span class="tag">Latest</span>
-          <h3>Twenty Five Years in Capital: What I Have Actually Done</h3>
-          <p>A career that looks scattered on paper has one through line. Here it is.</p>
-          <span class="when">September 2026</span>
+        <a class="feature-card" href="articles/negative-days-on-a-business-bank-statement.html">
+          <img class="thumb" src="assets/img/negative-days-on-a-business-bank-statement.jpg" alt="Hands on a calculator beside a laptop showing a spreadsheet" loading="lazy">
+          <span class="tag">Latest &middot; Amsterdam Capital Group</span>
+          <h3>Negative Days on a Business Bank Statement: What a Funder Reads Into Them</h3>
+          <p>A day that ends below zero tells a funder more than the revenue line. Most of those days come from timing, and timing can be moved.</p>
+          <span class="when">December 2026</span>
         </a>
-        <a class="feature-card" href="articles/what-a-thousand-closings-taught-me.html">
-          <span class="tag">Practice</span>
-          <h3>What a Thousand Closings Taught Me About Saying No</h3>
-          <p>The transactions I declined shaped the business more than the ones I closed.</p>
-          <span class="when">September 2026</span>
+        <a class="feature-card" href="articles/what-documents-do-you-need-to-collect-an-mca-default.html">
+          <img class="thumb" src="assets/img/what-documents-do-you-need-to-collect-an-mca-default.jpg" alt="A drawer of hanging file folders with blank tabs" loading="lazy">
+          <span class="tag">Lexington Recovery</span>
+          <h3>What Documents Do You Need to Collect an MCA Default? Start With Three</h3>
+          <p>What documents do you need to collect an MCA default: the three Lexington Recovery asks for at placement, what each one is used for, and the extra paper that changes what a review can find.</p>
+          <span class="when">December 2026</span>
         </a>
-        <a class="feature-card" href="articles/how-i-built-a-referral-channel.html">
-          <span class="tag">Business development</span>
-          <h3>How I Built a Referral Channel From Zero</h3>
-          <p>Ten partners, fifty qualified applications a month, and the part nobody tells you about channel building.</p>
-          <span class="when">September 2026</span>
+        <a class="feature-card" href="articles/caffeine-free-drinks-for-travel-days.html">
+          <img class="thumb" src="assets/img/caffeine-free-drinks-for-travel-days.jpg" alt="Three Kenetik shots on a yellow backdrop" loading="lazy">
+          <span class="tag">Kenetik</span>
+          <h3>Caffeine Free Drinks for Travel Days: Plan Around the Hour You Land</h3>
+          <p>Holiday travel runs on the airline's clock or the highway's. Work your drinks backward from the night you want at the other end, and pack one you never have to time.</p>
+          <span class="when">November 2026</span>
         </a>
       </div>
 
-      <p class="subhead">More writing</p>
+      <p class="subhead">Earlier articles</p>
       <div class="writing-item">
-        <a href="articles/negative-days-on-a-business-bank-statement.html">Negative Days on a Business Bank Statement: What a Funder Reads Into Them</a>
-        <div class="meta">Amsterdam Capital Group &middot; December 2026</div>
+        <img class="thumb" src="assets/img/merchant-cash-advance-daily-payment.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/merchant-cash-advance-daily-payment.html">Merchant Cash Advance Daily Payment: Test It Against Your Slowest Week</a>
+          <div class="meta">Amsterdam Capital Group &middot; November 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/what-documents-do-you-need-to-collect-an-mca-default.html">What Documents Do You Need to Collect an MCA Default? Start With Three</a>
-        <div class="meta">Lexington Recovery &middot; December 2026</div>
+        <img class="thumb" src="assets/img/when-to-place-a-defaulted-mca-account.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/when-to-place-a-defaulted-mca-account.html">When to Place a Defaulted MCA Account: The Cost of Waiting</a>
+          <div class="meta">Lexington Recovery &middot; November 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/receivable-lien-against-payment-processor.html">Receivable Lien Against a Payment Processor: When It Works and When It Backfires</a>
-        <div class="meta">Lexington Recovery &middot; November 2026</div>
+        <img class="thumb" src="assets/img/receivable-lien-against-payment-processor.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/receivable-lien-against-payment-processor.html">Receivable Lien Against a Payment Processor: When It Works and When It Backfires</a>
+          <div class="meta">Lexington Recovery &middot; November 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/when-to-place-a-defaulted-mca-account.html">When to Place a Defaulted MCA Account: The Cost of Waiting</a>
-        <div class="meta">Lexington Recovery &middot; November 2026</div>
+        <img class="thumb" src="assets/img/best-drink-for-focus-while-trading.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/best-drink-for-focus-while-trading.html">Best Drink for Focus While Trading: Pick the One You Never Have to Time</a>
+          <div class="meta">Kenetik &middot; November 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/caffeine-free-drinks-for-travel-days.html">Caffeine Free Drinks for Travel Days: Plan Around the Hour You Land</a>
-        <div class="meta">Kenetik &middot; November 2026</div>
+        <img class="thumb" src="assets/img/merchant-cash-advance-for-inventory.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/merchant-cash-advance-for-inventory.html">Merchant Cash Advance for Inventory: Run the Slow Case Before You Buy</a>
+          <div class="meta">Amsterdam Capital Group &middot; November 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/merchant-cash-advance-daily-payment.html">Merchant Cash Advance Daily Payment: Test It Against Your Slowest Week</a>
-        <div class="meta">Amsterdam Capital Group &middot; November 2026</div>
+        <img class="thumb" src="assets/img/how-to-cut-back-on-caffeine.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/how-to-cut-back-on-caffeine.html">How to Cut Back on Caffeine: Start With the Cup You Would Miss Least</a>
+          <div class="meta">Kenetik &middot; October 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/best-drink-for-focus-while-trading.html">Best Drink for Focus While Trading: Pick the One You Never Have to Time</a>
-        <div class="meta">Kenetik &middot; November 2026</div>
+        <img class="thumb" src="assets/img/seasonal-business-funding.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/seasonal-business-funding.html">Seasonal Business Funding: The Three Months a Funder Reads Decide the File</a>
+          <div class="meta">Amsterdam Capital Group &middot; October 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/merchant-cash-advance-for-inventory.html">Merchant Cash Advance for Inventory: Run the Slow Case Before You Buy</a>
-        <div class="meta">Amsterdam Capital Group &middot; November 2026</div>
+        <img class="thumb" src="assets/img/what-does-natural-mean-on-a-drink-label.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/what-does-natural-mean-on-a-drink-label.html">What Does Natural Mean on a Drink Label? Less Than You Would Guess</a>
+          <div class="meta">Kenetik &middot; October 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/how-to-cut-back-on-caffeine.html">How to Cut Back on Caffeine: Start With the Cup You Would Miss Least</a>
-        <div class="meta">Kenetik &middot; October 2026</div>
+        <img class="thumb" src="assets/img/merchant-cash-advance-renewal-better-terms.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/merchant-cash-advance-renewal-better-terms.html">Merchant Cash Advance Renewal: How Better Terms Get Earned on the First Position</a>
+          <div class="meta">Amsterdam Capital Group &middot; October 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/seasonal-business-funding.html">Seasonal Business Funding: The Three Months a Funder Reads Decide the File</a>
-        <div class="meta">Amsterdam Capital Group &middot; October 2026</div>
+        <img class="thumb" src="assets/img/best-time-of-day-to-drink-ketones.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/best-time-of-day-to-drink-ketones.html">Best Time of Day to Drink Ketones: Start With the Dose You Would Take Back</a>
+          <div class="meta">Kenetik &middot; September 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/what-does-natural-mean-on-a-drink-label.html">What Does Natural Mean on a Drink Label? Less Than You Would Guess</a>
-        <div class="meta">Kenetik &middot; October 2026</div>
+        <img class="thumb" src="assets/img/how-fast-can-i-get-business-funding.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/how-fast-can-i-get-business-funding.html">How Fast Can I Get Business Funding? What Has to Be True on Your Side</a>
+          <div class="meta">Amsterdam Capital Group &middot; September 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/merchant-cash-advance-renewal-better-terms.html">Merchant Cash Advance Renewal: How Better Terms Get Earned on the First Position</a>
-        <div class="meta">Amsterdam Capital Group &middot; October 2026</div>
+        <img class="thumb" src="assets/img/ketones-for-shift-work-and-long-drives.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/ketones-for-shift-work-and-long-drives.html">Ketones for Shift Work and Long Drives: The Hour Four Problem</a>
+          <div class="meta">Kenetik &middot; September 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/best-time-of-day-to-drink-ketones.html">Best Time of Day to Drink Ketones: Start With the Dose You Would Take Back</a>
-        <div class="meta">Kenetik &middot; September 2026</div>
+        <img class="thumb" src="assets/img/how-much-funding-can-my-business-get.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/how-much-funding-can-my-business-get.html">How Much Funding Can My Business Get? What Underwriting Actually Reads</a>
+          <div class="meta">Amsterdam Capital Group &middot; September 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/how-fast-can-i-get-business-funding.html">How Fast Can I Get Business Funding? What Has to Be True on Your Side</a>
-        <div class="meta">Amsterdam Capital Group &middot; September 2026</div>
+        <img class="thumb" src="assets/img/why-i-still-trade.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/why-i-still-trade.html">Why I Still Trade Every Session</a>
+          <div class="meta">September 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/ketones-for-shift-work-and-long-drives.html">Ketones for Shift Work and Long Drives: The Hour Four Problem</a>
-        <div class="meta">Kenetik &middot; September 2026</div>
+        <img class="thumb" src="assets/img/what-a-thousand-closings-taught-me.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/what-a-thousand-closings-taught-me.html">What a Thousand Closings Taught Me About Saying No</a>
+          <div class="meta">September 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/why-i-still-trade.html">Why I Still Trade Every Session</a>
-        <div class="meta">September 2026</div>
+        <img class="thumb" src="assets/img/twenty-five-years-in-capital.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/twenty-five-years-in-capital.html">Twenty Five Years in Capital: What I Have Actually Done</a>
+          <div class="meta">September 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/how-much-funding-can-my-business-get.html">How Much Funding Can My Business Get? What Underwriting Actually Reads</a>
-        <div class="meta">Amsterdam Capital Group &middot; September 2026</div>
+        <img class="thumb" src="assets/img/how-i-built-a-referral-channel.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/how-i-built-a-referral-channel.html">How I Built a Referral Channel From Zero</a>
+          <div class="meta">September 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/how-long-does-caffeine-stay-in-your-system.html">The Coffee You Drank at 3 PM Is Still Working at Midnight</a>
-        <div class="meta">Kenetik &middot; September 2026</div>
+        <img class="thumb" src="assets/img/how-long-does-caffeine-stay-in-your-system.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/how-long-does-caffeine-stay-in-your-system.html">The Coffee You Drank at 3 PM Is Still Working at Midnight</a>
+          <div class="meta">Kenetik &middot; September 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/factor-rate-vs-interest-rate-explained.html">Factor Rate vs Interest Rate: What an Advance Actually Costs</a>
-        <div class="meta">Amsterdam Capital Group &middot; August 2026</div>
+        <img class="thumb" src="assets/img/factor-rate-vs-interest-rate-explained.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/factor-rate-vs-interest-rate-explained.html">Factor Rate vs Interest Rate: What an Advance Actually Costs</a>
+          <div class="meta">Amsterdam Capital Group &middot; August 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/trucking-business-funding-bad-credit.html">Trucking Funding With Bad Credit: What a Parked Truck Costs</a>
-        <div class="meta">Amsterdam Capital Group &middot; August 2026</div>
+        <img class="thumb" src="assets/img/informed-sport-certified-what-it-means.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/informed-sport-certified-what-it-means.html">Informed Sport Certified: What Third Party Testing Actually Means</a>
+          <div class="meta">Kenetik &middot; August 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/informed-sport-certified-what-it-means.html">Informed Sport Certified: What Third Party Testing Actually Means</a>
-        <div class="meta">Kenetik &middot; August 2026</div>
+        <img class="thumb" src="assets/img/trucking-business-funding-bad-credit.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/trucking-business-funding-bad-credit.html">Trucking Funding With Bad Credit: What a Parked Truck Costs</a>
+          <div class="meta">Amsterdam Capital Group &middot; August 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/ketones-before-workout-fasted-training.html">Ketones Before a Workout: The Honest Version of Fasted Training</a>
-        <div class="meta">Kenetik &middot; August 2026</div>
+        <img class="thumb" src="assets/img/ketones-before-workout-fasted-training.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/ketones-before-workout-fasted-training.html">Ketones Before a Workout: The Honest Version of Fasted Training</a>
+          <div class="meta">Kenetik &middot; August 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/what-underwriters-look-for-in-bank-statements.html">What Do Underwriters Look For in Bank Statements: Five Numbers That Decide You</a>
-        <div class="meta">Amsterdam Capital Group &middot; July 2026</div>
+        <img class="thumb" src="assets/img/what-underwriters-look-for-in-bank-statements.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/what-underwriters-look-for-in-bank-statements.html">What Do Underwriters Look For in Bank Statements: Five Numbers That Decide You</a>
+          <div class="meta">Amsterdam Capital Group &middot; July 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/the-2pm-wall.html">The 2 PM Wall</a>
-        <div class="meta">Kenetik &middot; July 2026</div>
+        <img class="thumb" src="assets/img/the-2pm-wall.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/the-2pm-wall.html">The 2 PM Wall</a>
+          <div class="meta">Kenetik &middot; July 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="articles/when-the-bank-says-no.html">When the Bank Says No: A Field Guide to Fast Business Funding</a>
-        <div class="meta">Amsterdam Capital Group &middot; July 2026</div>
+        <img class="thumb" src="assets/img/when-the-bank-says-no.jpg" alt="" loading="lazy">
+        <div>
+          <a href="articles/when-the-bank-says-no.html">When the Bank Says No: A Field Guide to Fast Business Funding</a>
+          <div class="meta">Amsterdam Capital Group &middot; July 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="https://medium.com/@eliceaga/the-money-costs-more-than-the-rate-what-small-business-owners-should-ask-before-taking-working-65d7dad5ce29" rel="me">The Money Costs More Than the Rate: What Small-Business Owners Should Ask Before Taking Working Capital</a>
-        <div class="meta">Medium &middot; 2026</div>
+        <div>
+          <a href="https://medium.com/@eliceaga/the-money-costs-more-than-the-rate-what-small-business-owners-should-ask-before-taking-working-65d7dad5ce29" rel="me">The Money Costs More Than the Rate: What Small-Business Owners Should Ask Before Taking Working Capital</a>
+          <div class="meta">Medium &middot; 2026</div>
+        </div>
       </div>
       <div class="writing-item">
-        <a href="https://substack.com/@edwardliceaga1" rel="me">Working Capital: essays on financing, markets, and performance</a>
-        <div class="meta">Substack &middot; weekly</div>
+        <div>
+          <a href="https://substack.com/@edwardliceaga1" rel="me">Working Capital: essays on financing, markets, and performance</a>
+          <div class="meta">Substack &middot; weekly</div>
+        </div>
       </div>
     </section>
 
